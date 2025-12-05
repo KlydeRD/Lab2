@@ -1,0 +1,18 @@
+[
+    {
+        "id": "a5a5259f058c871d",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "fc3e1e306a9cad76",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    }
+]
